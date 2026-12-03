@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Loggedin - Session Manager: Limit Concurrent Logins & Auto Logout 3.4.1\n"
+"Project-Id-Version: Loggedin - Session Manager: Limit Concurrent Logins & Auto Logout 3.4.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/loggedin\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-08T18:17:02+00:00\n"
+"POT-Creation-Date: 2026-12-02T12:59:08+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: loggedin\n"
@@ -107,7 +107,7 @@ msgid "Loggedin can leave users who manage the site out of the login limit, so a
 msgstr ""
 
 #: src/Admin/ExemptAdminsNotice.php:164
-#: assets/src/admin/pages/lockout.js:52
+#: assets/src/admin/pages/lockout.js:54
 msgid "Don’t limit administrators"
 msgstr ""
 
@@ -220,6 +220,30 @@ msgstr ""
 #: src/Modules/Lockout/Displaced.php:228
 msgid "You were signed out because your account signed in on another device."
 msgstr ""
+
+#: src/Modules/Lockout/Displacing.php:304
+msgid "Your account reached its device limit, so your oldest session was signed out."
+msgstr ""
+
+#. translators: %d: number of sessions signed out.
+#: src/Modules/Lockout/Displacing.php:307
+#, php-format
+msgid "Your account reached its device limit, so your %d oldest session was signed out."
+msgid_plural "Your account reached its device limit, so your %d oldest sessions were signed out."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Modules/Lockout/Displacing.php:317
+msgid "Your account reached its device limit, so your other device was signed out."
+msgstr ""
+
+#. translators: %d: number of devices signed out.
+#: src/Modules/Lockout/Displacing.php:320
+#, php-format
+msgid "Your account reached its device limit, so your %d other device was signed out."
+msgid_plural "Your account reached its device limit, so your %d other devices were signed out."
+msgstr[0] ""
+msgstr[1] ""
 
 #: src/Modules/Lockout/Unlock.php:167
 msgid "Email me a link to sign out my other devices."
@@ -391,27 +415,27 @@ msgstr ""
 msgid "Unknown device"
 msgstr ""
 
-#: src/Settings/Settings.php:170
+#: src/Settings/Settings.php:171
 msgid "Logout Oldest"
 msgstr ""
 
-#: src/Settings/Settings.php:171
+#: src/Settings/Settings.php:172
 msgid "The new login ends the oldest session. Needs WordPress’s default session storage (user meta)."
 msgstr ""
 
-#: src/Settings/Settings.php:174
+#: src/Settings/Settings.php:175
 msgid "Logout All"
 msgstr ""
 
-#: src/Settings/Settings.php:175
+#: src/Settings/Settings.php:176
 msgid "The new login ends every other session."
 msgstr ""
 
-#: src/Settings/Settings.php:178
+#: src/Settings/Settings.php:179
 msgid "Block New"
 msgstr ""
 
-#: src/Settings/Settings.php:179
+#: src/Settings/Settings.php:180
 msgid "The new login is refused until an older session ends or expires."
 msgstr ""
 
@@ -833,60 +857,68 @@ msgstr ""
 msgid "Copy versions"
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:45
+#: assets/src/admin/pages/lockout.js:47
 msgid "Administrators"
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:46
+#: assets/src/admin/pages/lockout.js:48
 msgid "Keep the people who run the site from being locked out of it."
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:53
+#: assets/src/admin/pages/lockout.js:55
 msgid "Users who can manage the site can sign in on any number of devices, and are never signed out by the limit."
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:62
+#: assets/src/admin/pages/lockout.js:64
 msgid "Blocked logins"
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:65
+#: assets/src/admin/pages/lockout.js:67
 msgid "What someone sees when Block New refuses their login, and how they can get back in."
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:69
+#: assets/src/admin/pages/lockout.js:71
 msgid "Used with Block New. The login limit is set to sign out other devices instead, so nobody is blocked right now."
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:76
+#: assets/src/admin/pages/lockout.js:78
 msgid "Message"
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:77
+#: assets/src/admin/pages/lockout.js:79
 msgid "Leave empty to use the message shown. A link, bold and italics are allowed."
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:86
+#: assets/src/admin/pages/lockout.js:88
 msgid "Let blocked users sign out their other devices"
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:90
+#: assets/src/admin/pages/lockout.js:92
 msgid "The error offers to email a link. Opening it signs the account out everywhere, so the person can log in. Only shown after the right password."
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:99
+#: assets/src/admin/pages/lockout.js:101
 msgid "Signed out by a newer login"
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:100
+#: assets/src/admin/pages/lockout.js:102
 msgid "With Logout Oldest or Logout All, a new login signs out an older device. The login screen on that device says why."
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:107
+#: assets/src/admin/pages/lockout.js:109
 msgid "Send them to this page instead"
 msgstr ""
 
-#: assets/src/admin/pages/lockout.js:108
+#: assets/src/admin/pages/lockout.js:110
 msgid "Optional. Where that device goes on its next page view, such as your membership account page. It must be on this site."
+msgstr ""
+
+#: assets/src/admin/pages/lockout.js:120
+msgid "Tell the new login"
+msgstr ""
+
+#: assets/src/admin/pages/lockout.js:121
+msgid "After a login signs out other devices, the next page says so: a notice in the dashboard, or a store notice on WooCommerce sites."
 msgstr ""
 
 #: assets/src/admin/pages/login-limits.js:53

@@ -65,6 +65,7 @@ class ComposerStaticInit0ccd1252ad7764c793e490dd2e571496
         'FoxeLabs\\Loggedin\\Modules\\AutoLogout\\Lifetime' => __DIR__ . '/../..' . '/src/Modules/AutoLogout/Lifetime.php',
         'FoxeLabs\\Loggedin\\Modules\\AutoLogout\\Settings' => __DIR__ . '/../..' . '/src/Modules/AutoLogout/Settings.php',
         'FoxeLabs\\Loggedin\\Modules\\Lockout\\Displaced' => __DIR__ . '/../..' . '/src/Modules/Lockout/Displaced.php',
+        'FoxeLabs\\Loggedin\\Modules\\Lockout\\Displacing' => __DIR__ . '/../..' . '/src/Modules/Lockout/Displacing.php',
         'FoxeLabs\\Loggedin\\Modules\\Lockout\\Lockout' => __DIR__ . '/../..' . '/src/Modules/Lockout/Lockout.php',
         'FoxeLabs\\Loggedin\\Modules\\Lockout\\Unlock' => __DIR__ . '/../..' . '/src/Modules/Lockout/Unlock.php',
         'FoxeLabs\\Loggedin\\Modules\\Module' => __DIR__ . '/../..' . '/src/Modules/Module.php',

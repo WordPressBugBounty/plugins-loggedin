@@ -40,6 +40,7 @@ return array(
     'FoxeLabs\\Loggedin\\Modules\\AutoLogout\\Lifetime' => $baseDir . '/src/Modules/AutoLogout/Lifetime.php',
     'FoxeLabs\\Loggedin\\Modules\\AutoLogout\\Settings' => $baseDir . '/src/Modules/AutoLogout/Settings.php',
     'FoxeLabs\\Loggedin\\Modules\\Lockout\\Displaced' => $baseDir . '/src/Modules/Lockout/Displaced.php',
+    'FoxeLabs\\Loggedin\\Modules\\Lockout\\Displacing' => $baseDir . '/src/Modules/Lockout/Displacing.php',
     'FoxeLabs\\Loggedin\\Modules\\Lockout\\Lockout' => $baseDir . '/src/Modules/Lockout/Lockout.php',
     'FoxeLabs\\Loggedin\\Modules\\Lockout\\Unlock' => $baseDir . '/src/Modules/Lockout/Unlock.php',
     'FoxeLabs\\Loggedin\\Modules\\Module' => $baseDir . '/src/Modules/Module.php',
